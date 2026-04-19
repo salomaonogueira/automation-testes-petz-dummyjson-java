@@ -46,10 +46,10 @@ Para viabilizar a execução em ambientes de nuvem e contornar bloqueios de segu
 
 ### Execução via Terminal
 1. Clone o repositório:
-   git clone https://github.com/salomaonogueira/automacao-web-petz.git
+   git clone https://github.com/salomaonogueira/automation-testes-petz-dummyjson-java.git
 
 2. Acesse o diretório raiz:
-   cd automacao-web-petz
+   cd automation-testes-petz-dummyjson-java
 
 3. Execute todos os testes (Web e API):
    mvn clean test
